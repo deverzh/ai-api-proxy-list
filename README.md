@@ -215,6 +215,8 @@
 | 181 | 极速AI | [aicodee.com](https://aicodee.com) | 多模型 | 待确认 | - | 超时 |
 | 182 | 酸枝云 | [suanzhi.cloud](https://suanzhi.cloud) | 多模型 | 待确认 | - | 超时 |
 
+|  | PingCode AI | [pingcode.ai](https://pingcode.ai) | Claude / GPT / Gemini / Grok / DeepSeek / Kimi / Z.ai | [api.pingcode.ai/v1](https://api.pingcode.ai/v1) |  |  |
+
 ## 📚 数据来源
 
 本项目的服务商数据主要来源于以下项目：
